@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------------------
+# Licensed PDK / model cards — never commit these.
+# The TSMC / Cadence 45 nm kit is distributed under licence and must not be
+# redistributed in a public repository.
+# ---------------------------------------------------------------------------
+*.lib
+*.scs
+*.va
+*.pm
+*.mod
+pdk/
+PDK/
+
+# ---------------------------------------------------------------------------
+# Cadence / Spectre work directories and exported outputs
+# ---------------------------------------------------------------------------
+*.raw
+*.psf
+*.ac
+*.tran
+*.dc
+*.stb
+*.pnoise
+*.spectre.out
+*.log
+*.history
+*.tmp
+*.out
+cds.lib
+*.cdslck
+*.oa
+*.man
+*.mosaic
+*.mode
+*.drc
+*.lvs
+*.ext
+*.gds
+*.oas
+*.calibre
+*.svdb
+*.sdf
+*.sdf.gz
+*.vcd
+*.fsdb
+*.tr0
+*.trn
+*.swp
+*~netlist
+*~*.il
+*.bak
+
+# ---------------------------------------------------------------------------
+# macOS
+# ---------------------------------------------------------------------------
+.DS_Store
+._*
